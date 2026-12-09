@@ -161,7 +161,7 @@
     "zod": "^3.24.0"
   },
   "optionalDependencies": {
-    "@earendil-works/pi-coding-agent": "0.84.4",
+    "@earendil-works/pi-coding-agent": "1.8.0",
     "puppeteer": "^25.10.0"
   },
   "devDependencies": {
